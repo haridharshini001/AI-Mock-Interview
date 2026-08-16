@@ -1,0 +1,85 @@
+AI MOCK INTERVIEW — TRANSCRIPT
+==================================================
+
+Interviewer: Give me a quick overview of your experience.
+Candidate:   myself Janani Priya from Chengalpattu I am currently pursuing BE Computer Science at Tagore Engineering college I have skills in Python HTML C plus plus Java
+Interviewer: That's a great set of skills you have, Janani, can you tell me about a project where you applied your knowledge of Python, HTML, C++, and Java to solve a real-world problem? 
+How do you think your skills and experience will help you contribute to our organization, and what are your expectations from this role?
+Candidate:   I have completed my project in house price prediction the main objective of my project is to predict the house price exactly
+Interviewer: How did you handle instances where the predicted house prices deviated significantly from the actual prices, and what measures did you take to improve the accuracy of your predictions?
+What were some of the key factors or features that your model identified as having the most significant impact on house prices, and how did you incorporate them into your prediction algorithm?
+Candidate:   predicting the house price based on the different features such as square feet
+Interviewer: How do you think the model's performance would be affected if we were to incorporate additional features, such as the number of bedrooms and location, into the house price prediction algorithm?
+Would this require significant changes to the existing model architecture or could we simply add these new features as inputs to the existing model?
+Candidate:   the biggest challenge was integrating multiple Technologies together I had to Combine speech recognition text to speech thinker code editor and Gemini API while keeping the interview flow smooth I also and issues like APK errors
+Interviewer: Write a Python program that takes a string as input and returns the most frequently occurring character in the string. If there are multiple characters with the same highest frequency, return any one of them. For example, if the input string is "hello", the output could be "l".
+Candidate:   from collections import Counter
+
+def most_frequent_char(input_string: str) -> str:
+    """
+    Returns the most frequently occurring character in the input string.
+    If the string is empty, returns an empty string.
+    """
+    if not input_string:
+        return ""
+    
+    # Count occurrences of all characters in the string
+    char_counts = Counter(input_string)
+    
+    # most_common(1) returns a list containing a tuple: [(character, count)]
+    most_common_element = char_counts.most_common(1)[0]
+    
+    # Return just the character (first element of the tuple)
+    return most_common_element[0]
+
+# --- Example Usage ---
+if __name__ == "__main__":
+    test_str = "hello"
+    result = most_frequent_char(test_str)
+    print(f"The most frequent character in '{test_str}' is: '{result}'")
+
+Interviewer: Write a Python program that takes a string as input and returns the string with all vowels removed. The program should handle both lowercase and uppercase vowels. For example, if the input string is "Hello World", the output should be "Hll Wrld".
+Candidate:   def remove_vowels(input_string: str) -> str:
+    """
+    Takes a string as input and returns a new string with all vowels removed.
+    Handles both lowercase and uppercase vowels.
+    """
+    # Define vowels in a set for O(1) fast membership lookup
+    vowels = {'a', 'e', 'i', 'o', 'u', 'A', 'E', 'I', 'O', 'U'}
+    
+    # Filter out characters that are in the vowels set
+    no_vowels = [char for char in input_string if char not in vowels]
+    
+    # Join the characters back into a single string
+    return "".join(no_vowels)
+
+
+# --- Example Usage ---
+if __name__ == "__main__":
+    test_str = "Hello World"
+    result = remove_vowels(test_str)
+    print(f"Original: '{test_str}'")
+    print(f"Result:   '{result}'")
+
+
+==================================================
+PROGRAMMING EVALUATIONS
+==================================================
+
+Question: Write a Python program that takes a string as input and returns the most frequently occurring character in the string. If there are multiple characters with the same highest frequency, return any one of them. For example, if the input string is "hello", the output could be "l".
+Language: Python
+Overall Score: 9/10
+Verdict: The code is well-written and effectively solves the problem.
+Correctness: The code correctly identifies the most frequent character in the input string.
+Logic: The logic is straightforward and effectively utilizes the Counter class from the collections module.
+Code Quality: The code is well-structured, readable, and adheres to Python coding standards.
+Suggestions: Consider adding input validation to handle non-string inputs., Add a docstring explaining the return value when there are multiple characters with the same highest frequency.
+
+Question: Write a Python program that takes a string as input and returns the string with all vowels removed. The program should handle both lowercase and uppercase vowels. For example, if the input string is "Hello World", the output should be "Hll Wrld".
+Language: Python
+Overall Score: 9/10
+Verdict: The code is well-written and effectively solves the problem.
+Correctness: The code correctly removes both lowercase and uppercase vowels from the input string.
+Logic: The logic is sound, utilizing a set for efficient vowel lookup and a list comprehension to filter out vowels.
+Code Quality: The code is well-structured, readable, and follows standard professional guidelines.
+Suggestions: Consider adding input validation to handle None or non-string inputs., Add a docstring parameter description for the input_string parameter.
