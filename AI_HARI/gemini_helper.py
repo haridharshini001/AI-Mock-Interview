@@ -8,8 +8,8 @@ from config import GROQ_API_KEY
 # Initialize the Groq client
 client = Groq(api_key=GROQ_API_KEY)
 
-# Llama 3.3 70B is fast and great at executing structured evaluations
-MODEL_NAME = "llama-3.3-70b-versatile"
+# Llama 3.1 70B is fast and great at executing structured evaluations
+MODEL_NAME = "llama-3.1-70b-versatile"
 
 
 def generate_interview_followup(answer):
