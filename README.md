@@ -1,4 +1,6 @@
 # AI Mock Interview Assistant
+Developed a Python-based AI Mock Interview application for technical and HR interview practice using Speech Recognition, Groq LLM and AI-generated follow-up questions.
+Integrated Edge TTS, Pygame, FAISS, PyTorch and NumPy to support voice interaction, interview processing, transcript logging and automated evaluation.
 
 An interactive AI-driven mock interview application built with Python that simulates real-time technical and HR interview scenarios. Powered by **Groq** and **Llama 3.1 (70B Versatile)**, it dynamically generates contextual follow-up questions, supports voice/audio output (TTS), and saves interview transcripts for review.
 
